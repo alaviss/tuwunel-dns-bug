@@ -5,7 +5,7 @@ address = "0.0.0.0"
 port = 8008
 admin_execute = ["users create-user admin"]
 #dns_min_ttl = 0  # NOTE: Uncomment this and the test will work
-dns_passthru_appservice = true
+dns_passthru_appservices = true
 
 [global.appservice.test]
 url = "http://test-appservice:8000"
