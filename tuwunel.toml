@@ -1,0 +1,18 @@
+[global]
+server_name = "localhost"
+database_path = "/tmp/tuwunel"
+address = "0.0.0.0"
+port = 8008
+admin_execute = ["users create-user admin"]
+#dns_min_ttl = 0  # NOTE: Uncomment this and the test will work
+dns_passthru_appservice = true
+
+[global.appservice.test]
+url = "http://test-appservice:8000"
+as_token = "test_token_as"
+hs_token = "test_token_hs"
+sender_localpart = "_test_service"
+
+[[global.appservice.test.users]]
+exclusive = true
+regex = "^@_test_.*"
